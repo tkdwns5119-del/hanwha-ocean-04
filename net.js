@@ -5,7 +5,6 @@
 (() => {
   if (window.claude?.use) return;
   const RELAYS = window.OC04_RELAYS || [
-    'wss://mqtt.eclipseprojects.io:443/mqtt',
     'wss://broker.emqx.io:8084/mqtt',
     'wss://broker.hivemq.com:8884/mqtt',
   ];
